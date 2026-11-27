@@ -1,0 +1,15 @@
+{
+  "version": "0.1.13",
+  "notes": "Automated release for Jewellery Ledger v0.1.13. Contains Windows setup installer and auto-update assets.",
+  "pub_date": "2026-11-27T07:50:16.622Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcEZ2ZzROWGdSTGxiS0loenpJdW05Yzl1QVIwL2lhSjBNWktXWjJ2ZTNEb2V6TU8yS3QyWVc5QUovMndOcWZ4aGwrb0o2MGF3REthTExQbWZlRDZ1dDhvZ0FjVDVyZ2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzY1ODEyCWZpbGU6SmV3ZWxsZXJ5IExlZGdlcl8wLjEuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMwpQZm5sb3hBMXJBUnF5Y3QvNFhDdzFoMGRrQkNTYW9lZVVBY1BqbDcwVFEzMWl6c0s3cytpV3l1SllqaGpucWVXL2ZWWDFEVkpFN0E4bWZEU0FyMVBEUT09Cg==",
+      "url": "https://github.com/akshat3410/jewelry-releases/releases/download/v0.1.13/Jewellery.Ledger_0.1.13_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcEZ2ZzROWGdSTGxiS0loenpJdW05Yzl1QVIwL2lhSjBNWktXWjJ2ZTNEb2V6TU8yS3QyWVc5QUovMndOcWZ4aGwrb0o2MGF3REthTExQbWZlRDZ1dDhvZ0FjVDVyZ2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzY1ODEyCWZpbGU6SmV3ZWxsZXJ5IExlZGdlcl8wLjEuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMwpQZm5sb3hBMXJBUnF5Y3QvNFhDdzFoMGRrQkNTYW9lZVVBY1BqbDcwVFEzMWl6c0s3cytpV3l1SllqaGpucWVXL2ZWWDFEVkpFN0E4bWZEU0FyMVBEUT09Cg==",
+      "url": "https://github.com/akshat3410/jewelry-releases/releases/download/v0.1.13/Jewellery.Ledger_0.1.13_x64-setup.exe"
+    }
+  }
+}
