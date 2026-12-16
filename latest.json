@@ -1,15 +1,15 @@
 {
-  "version": "0.1.14",
-  "notes": "Automated release for Jewellery Ledger v0.1.14. Contains Windows setup installer and auto-update assets.",
-  "pub_date": "2026-12-03T10:30:32.344Z",
+  "version": "0.1.15",
+  "notes": "Automated release for Jewellery Ledger v0.1.15. Contains Windows setup installer and auto-update assets.",
+  "pub_date": "2026-12-16T15:38:16.342Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcEZ2ZzROWGdSTHA2NjBNbCszNEpJa1ZBL0FvTDFHUm9lNytFamQ0bjNsR1RkSDh3MzJzWFVBNTdNbU5jZEZRVDEvcnh5N3hORCtHUlZtdEIzNDRXYmRhNE92WCtoeUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkzODI4CWZpbGU6SmV3ZWxsZXJ5IExlZGdlcl8wLjEuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNApGZXJqS1lhZzBmVWNNYkttMWhEUFRCS3dpTERKNlBrcTVzTGZvM3pBUmpIV1p1UlZndXVhbGpmQk9DY0pQdGxoM0k2VkdyUlJlOGhWZTNhTUxlWUxBZz09Cg==",
-      "url": "https://github.com/akshat3410/jewelry-releases/releases/download/v0.1.14/Jewellery.Ledger_0.1.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcEZ2ZzROWGdSTHZQdTlRSmhOcndEbkxVdjJPVDh1cnJBMlg3OTdiRGI3N3RXZjVPTmN6cW9YTlpiejY4NWJ0Q0FOZ2ZxZHQ1T1pzUWgwU1dIN2p1OGpXK1RDMFd2WFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM1NDkyCWZpbGU6SmV3ZWxsZXJ5IExlZGdlcl8wLjEuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNQpjeXZpOHRWVWpRMS93UmhkUW1GeGZnQjlua2VlN05kNGdCOU85TlpydWd1a0QzWW01aTNhYnd6RGVFUlZFYkM3d1RNREJ1TWt4VW8vUWpCTHRhOHZEQT09Cg==",
+      "url": "https://github.com/akshat3410/jewelry-releases/releases/download/v0.1.15/Jewellery.Ledger_0.1.15_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcEZ2ZzROWGdSTHA2NjBNbCszNEpJa1ZBL0FvTDFHUm9lNytFamQ0bjNsR1RkSDh3MzJzWFVBNTdNbU5jZEZRVDEvcnh5N3hORCtHUlZtdEIzNDRXYmRhNE92WCtoeUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkzODI4CWZpbGU6SmV3ZWxsZXJ5IExlZGdlcl8wLjEuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNApGZXJqS1lhZzBmVWNNYkttMWhEUFRCS3dpTERKNlBrcTVzTGZvM3pBUmpIV1p1UlZndXVhbGpmQk9DY0pQdGxoM0k2VkdyUlJlOGhWZTNhTUxlWUxBZz09Cg==",
-      "url": "https://github.com/akshat3410/jewelry-releases/releases/download/v0.1.14/Jewellery.Ledger_0.1.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcEZ2ZzROWGdSTHZQdTlRSmhOcndEbkxVdjJPVDh1cnJBMlg3OTdiRGI3N3RXZjVPTmN6cW9YTlpiejY4NWJ0Q0FOZ2ZxZHQ1T1pzUWgwU1dIN2p1OGpXK1RDMFd2WFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM1NDkyCWZpbGU6SmV3ZWxsZXJ5IExlZGdlcl8wLjEuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNQpjeXZpOHRWVWpRMS93UmhkUW1GeGZnQjlua2VlN05kNGdCOU85TlpydWd1a0QzWW01aTNhYnd6RGVFUlZFYkM3d1RNREJ1TWt4VW8vUWpCTHRhOHZEQT09Cg==",
+      "url": "https://github.com/akshat3410/jewelry-releases/releases/download/v0.1.15/Jewellery.Ledger_0.1.15_x64-setup.exe"
     }
   }
 }
